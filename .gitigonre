@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# ChromaDB
+backend/chroma_db/
+
+# Uploaded documents
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# System
+.DS_Store
